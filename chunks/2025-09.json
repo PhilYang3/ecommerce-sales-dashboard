@@ -1,0 +1,1952 @@
+{
+  "2025-09-01": {
+    "douyin1": {
+      "gmv": 44934.0,
+      "refund": 4141.0,
+      "orders": 445.0,
+      "uv": 3529.0,
+      "pv": 142838.0,
+      "newcust": 0.0,
+      "adcost": 13020.53
+    },
+    "douyin2": {
+      "gmv": 67900.0,
+      "refund": 8299.0,
+      "orders": 456.0,
+      "uv": 2914.0,
+      "pv": 102741.0,
+      "newcust": 0.0,
+      "adcost": 25679.45
+    },
+    "douyin3": {
+      "gmv": 3190.6,
+      "refund": 297.0,
+      "orders": 32.0,
+      "uv": 402.0,
+      "pv": 11901.0,
+      "newcust": 0.0,
+      "adcost": 1406.12
+    },
+    "tmall_super": {
+      "gmv": 134395.0,
+      "refund": 10587.0,
+      "orders": 3667.0,
+      "uv": 15683.0,
+      "pv": 35988.0,
+      "newcust": 0.0,
+      "adcost": 0.0
+    },
+    "jd": {
+      "gmv": 148265.0,
+      "refund": 0.0,
+      "orders": 2001.0,
+      "uv": 4927.0,
+      "pv": 16935.0,
+      "newcust": 0.0,
+      "adcost": 10125.14
+    },
+    "tmall": {
+      "gmv": 90858.0,
+      "refund": 14217.0,
+      "orders": 1692.0,
+      "uv": 29572.0,
+      "pv": 83979.0,
+      "newcust": 0.0,
+      "adcost": 10736.0
+    },
+    "jd_pop": {
+      "gmv": 17757.0,
+      "refund": 431.0,
+      "orders": 278.0,
+      "uv": 1721.0,
+      "pv": 5197.0,
+      "newcust": 0.0,
+      "adcost": 1783.0
+    }
+  },
+  "2025-09-02": {
+    "douyin1": {
+      "gmv": 35532.0,
+      "refund": 2493.0,
+      "orders": 312.0,
+      "uv": 2163.0,
+      "pv": 92286.0,
+      "newcust": 0.0,
+      "adcost": 7930.01
+    },
+    "douyin2": {
+      "gmv": 72001.0,
+      "refund": 13153.0,
+      "orders": 476.0,
+      "uv": 2960.0,
+      "pv": 101297.0,
+      "newcust": 0.0,
+      "adcost": 26482.71
+    },
+    "douyin3": {
+      "gmv": 4193.7,
+      "refund": 228.0,
+      "orders": 42.0,
+      "uv": 577.0,
+      "pv": 18497.0,
+      "newcust": 0.0,
+      "adcost": 1755.32
+    },
+    "tmall_super": {
+      "gmv": 148591.0,
+      "refund": 12629.0,
+      "orders": 4187.0,
+      "uv": 15472.0,
+      "pv": 37424.0,
+      "newcust": 0.0,
+      "adcost": 0.0
+    },
+    "jd": {
+      "gmv": 132143.0,
+      "refund": 0.0,
+      "orders": 1952.0,
+      "uv": 6226.0,
+      "pv": 20053.0,
+      "newcust": 0.0,
+      "adcost": 10754.6
+    },
+    "tmall": {
+      "gmv": 86853.0,
+      "refund": 8746.0,
+      "orders": 1656.0,
+      "uv": 24457.0,
+      "pv": 72261.0,
+      "newcust": 0.0,
+      "adcost": 11156.0
+    },
+    "jd_pop": {
+      "gmv": 19874.0,
+      "refund": 779.0,
+      "orders": 293.0,
+      "uv": 1750.0,
+      "pv": 4823.0,
+      "newcust": 0.0,
+      "adcost": 1846.0
+    }
+  },
+  "2025-09-03": {
+    "douyin1": {
+      "gmv": 49355.0,
+      "refund": 4828.0,
+      "orders": 477.0,
+      "uv": 3186.0,
+      "pv": 132390.0,
+      "newcust": 0.0,
+      "adcost": 13165.53
+    },
+    "douyin2": {
+      "gmv": 67546.0,
+      "refund": 7807.0,
+      "orders": 444.0,
+      "uv": 2855.0,
+      "pv": 106201.0,
+      "newcust": 0.0,
+      "adcost": 25421.92
+    },
+    "douyin3": {
+      "gmv": 2873.6,
+      "refund": 746.7,
+      "orders": 28.0,
+      "uv": 486.0,
+      "pv": 15432.0,
+      "newcust": 0.0,
+      "adcost": 1673.1
+    },
+    "tmall_super": {
+      "gmv": 130399.0,
+      "refund": 10866.0,
+      "orders": 3970.0,
+      "uv": 11466.0,
+      "pv": 30795.0,
+      "newcust": 0.0,
+      "adcost": 0.0
+    },
+    "jd": {
+      "gmv": 117141.0,
+      "refund": 0.0,
+      "orders": 1669.0,
+      "uv": 4922.0,
+      "pv": 16933.0,
+      "newcust": 0.0,
+      "adcost": 7364.88
+    },
+    "tmall": {
+      "gmv": 88633.0,
+      "refund": 10436.0,
+      "orders": 1751.0,
+      "uv": 23186.0,
+      "pv": 70623.0,
+      "newcust": 0.0,
+      "adcost": 11242.0
+    },
+    "jd_pop": {
+      "gmv": 17211.0,
+      "refund": 1005.0,
+      "orders": 262.0,
+      "uv": 1847.0,
+      "pv": 5169.0,
+      "newcust": 0.0,
+      "adcost": 1777.0
+    }
+  },
+  "2025-09-04": {
+    "douyin1": {
+      "gmv": 40832.0,
+      "refund": 4798.0,
+      "orders": 395.0,
+      "uv": 2632.0,
+      "pv": 106658.0,
+      "newcust": 0.0,
+      "adcost": 11041.94
+    },
+    "douyin2": {
+      "gmv": 63658.0,
+      "refund": 10375.0,
+      "orders": 417.0,
+      "uv": 2649.0,
+      "pv": 87194.0,
+      "newcust": 0.0,
+      "adcost": 23975.33
+    },
+    "douyin3": {
+      "gmv": 2831.7,
+      "refund": 0.0,
+      "orders": 31.0,
+      "uv": 556.0,
+      "pv": 18443.0,
+      "newcust": 0.0,
+      "adcost": 1719.61
+    },
+    "tmall_super": {
+      "gmv": 119844.0,
+      "refund": 9642.0,
+      "orders": 3872.0,
+      "uv": 14646.0,
+      "pv": 34498.0,
+      "newcust": 0.0,
+      "adcost": 0.0
+    },
+    "jd": {
+      "gmv": 126245.0,
+      "refund": 0.0,
+      "orders": 1624.0,
+      "uv": 4945.0,
+      "pv": 16393.0,
+      "newcust": 0.0,
+      "adcost": 10893.56
+    },
+    "tmall": {
+      "gmv": 110725.0,
+      "refund": 9739.0,
+      "orders": 1952.0,
+      "uv": 24065.0,
+      "pv": 71052.0,
+      "newcust": 0.0,
+      "adcost": 10686.0
+    },
+    "jd_pop": {
+      "gmv": 16939.0,
+      "refund": 794.0,
+      "orders": 268.0,
+      "uv": 1837.0,
+      "pv": 5642.0,
+      "newcust": 0.0,
+      "adcost": 1718.0
+    }
+  },
+  "2025-09-05": {
+    "douyin1": {
+      "gmv": 33365.0,
+      "refund": 4365.0,
+      "orders": 332.0,
+      "uv": 2195.0,
+      "pv": 92524.0,
+      "newcust": 0.0,
+      "adcost": 8741.72
+    },
+    "douyin2": {
+      "gmv": 55429.0,
+      "refund": 7083.0,
+      "orders": 384.0,
+      "uv": 2455.0,
+      "pv": 90398.0,
+      "newcust": 0.0,
+      "adcost": 19859.41
+    },
+    "douyin3": {
+      "gmv": 1324.7,
+      "refund": 0.0,
+      "orders": 20.0,
+      "uv": 336.0,
+      "pv": 11732.0,
+      "newcust": 0.0,
+      "adcost": 1249.89
+    },
+    "tmall_super": {
+      "gmv": 102498.0,
+      "refund": 8067.0,
+      "orders": 2735.0,
+      "uv": 13110.0,
+      "pv": 32137.0,
+      "newcust": 0.0,
+      "adcost": 0.0
+    },
+    "jd": {
+      "gmv": 141936.0,
+      "refund": 0.0,
+      "orders": 2000.0,
+      "uv": 5292.0,
+      "pv": 19024.0,
+      "newcust": 0.0,
+      "adcost": 10094.86
+    },
+    "tmall": {
+      "gmv": 80594.0,
+      "refund": 7838.0,
+      "orders": 1623.0,
+      "uv": 26828.0,
+      "pv": 69300.0,
+      "newcust": 0.0,
+      "adcost": 10499.0
+    },
+    "jd_pop": {
+      "gmv": 20944.0,
+      "refund": 881.0,
+      "orders": 440.0,
+      "uv": 2589.0,
+      "pv": 6881.0,
+      "newcust": 0.0,
+      "adcost": 1609.0
+    }
+  },
+  "2025-09-06": {
+    "douyin1": {
+      "gmv": 45337.0,
+      "refund": 3876.0,
+      "orders": 508.0,
+      "uv": 4639.0,
+      "pv": 169070.0,
+      "newcust": 0.0,
+      "adcost": 5187.39
+    },
+    "douyin2": {
+      "gmv": 48182.0,
+      "refund": 5553.0,
+      "orders": 314.0,
+      "uv": 2185.0,
+      "pv": 85735.0,
+      "newcust": 0.0,
+      "adcost": 17326.01
+    },
+    "douyin3": {
+      "gmv": 1263.8,
+      "refund": 256.0,
+      "orders": 18.0,
+      "uv": 376.0,
+      "pv": 11255.0,
+      "newcust": 0.0,
+      "adcost": 1259.37
+    },
+    "tmall_super": {
+      "gmv": 136755.0,
+      "refund": 8889.0,
+      "orders": 4428.0,
+      "uv": 13780.0,
+      "pv": 34680.0,
+      "newcust": 0.0,
+      "adcost": 0.0
+    },
+    "jd": {
+      "gmv": 108284.0,
+      "refund": 0.0,
+      "orders": 1931.0,
+      "uv": 5046.0,
+      "pv": 17158.0,
+      "newcust": 0.0,
+      "adcost": 8040.41
+    },
+    "tmall": {
+      "gmv": 72516.0,
+      "refund": 5532.0,
+      "orders": 1490.0,
+      "uv": 20387.0,
+      "pv": 61821.0,
+      "newcust": 0.0,
+      "adcost": 9629.0
+    },
+    "jd_pop": {
+      "gmv": 16244.0,
+      "refund": 577.0,
+      "orders": 298.0,
+      "uv": 2001.0,
+      "pv": 5230.0,
+      "newcust": 0.0,
+      "adcost": 1635.0
+    }
+  },
+  "2025-09-07": {
+    "douyin1": {
+      "gmv": 25988.0,
+      "refund": 3082.0,
+      "orders": 309.0,
+      "uv": 3037.0,
+      "pv": 96623.0,
+      "newcust": 0.0,
+      "adcost": 1845.31
+    },
+    "douyin2": {
+      "gmv": 53016.0,
+      "refund": 7419.0,
+      "orders": 341.0,
+      "uv": 2061.0,
+      "pv": 85156.0,
+      "newcust": 0.0,
+      "adcost": 18832.12
+    },
+    "douyin3": {
+      "gmv": 1738.8,
+      "refund": 0.0,
+      "orders": 23.0,
+      "uv": 397.0,
+      "pv": 10471.0,
+      "newcust": 0.0,
+      "adcost": 1215.65
+    },
+    "tmall_super": {
+      "gmv": 137686.0,
+      "refund": 8027.0,
+      "orders": 4707.0,
+      "uv": 15075.0,
+      "pv": 38179.0,
+      "newcust": 0.0,
+      "adcost": 0.0
+    },
+    "jd": {
+      "gmv": 113632.0,
+      "refund": 0.0,
+      "orders": 1943.0,
+      "uv": 4883.0,
+      "pv": 16303.0,
+      "newcust": 0.0,
+      "adcost": 7182.68
+    },
+    "tmall": {
+      "gmv": 70073.0,
+      "refund": 6798.0,
+      "orders": 1429.0,
+      "uv": 19684.0,
+      "pv": 63431.0,
+      "newcust": 0.0,
+      "adcost": 9470.0
+    },
+    "jd_pop": {
+      "gmv": 18068.0,
+      "refund": 368.0,
+      "orders": 314.0,
+      "uv": 1880.0,
+      "pv": 5129.0,
+      "newcust": 0.0,
+      "adcost": 1469.0
+    }
+  },
+  "2025-09-08": {
+    "douyin1": {
+      "gmv": 29302.0,
+      "refund": 3676.0,
+      "orders": 290.0,
+      "uv": 2486.0,
+      "pv": 100429.0,
+      "newcust": 0.0,
+      "adcost": 7783.7
+    },
+    "douyin2": {
+      "gmv": 40583.0,
+      "refund": 4826.0,
+      "orders": 260.0,
+      "uv": 1693.0,
+      "pv": 74678.0,
+      "newcust": 0.0,
+      "adcost": 14406.0
+    },
+    "douyin3": {
+      "gmv": 2579.8,
+      "refund": 297.0,
+      "orders": 32.0,
+      "uv": 549.0,
+      "pv": 16873.0,
+      "newcust": 0.0,
+      "adcost": 2062.53
+    },
+    "tmall_super": {
+      "gmv": 197775.0,
+      "refund": 17340.0,
+      "orders": 5060.0,
+      "uv": 18104.0,
+      "pv": 47714.0,
+      "newcust": 0.0,
+      "adcost": 0.0
+    },
+    "jd": {
+      "gmv": 163244.0,
+      "refund": 0.0,
+      "orders": 2445.0,
+      "uv": 5790.0,
+      "pv": 19895.0,
+      "newcust": 0.0,
+      "adcost": 10788.75
+    },
+    "tmall": {
+      "gmv": 217242.0,
+      "refund": 47513.0,
+      "orders": 3079.0,
+      "uv": 31661.0,
+      "pv": 97656.0,
+      "newcust": 0.0,
+      "adcost": 17404.0
+    },
+    "jd_pop": {
+      "gmv": 20132.0,
+      "refund": 629.0,
+      "orders": 307.0,
+      "uv": 1928.0,
+      "pv": 5459.0,
+      "newcust": 0.0,
+      "adcost": 1834.0
+    }
+  },
+  "2025-09-09": {
+    "douyin1": {
+      "gmv": 32670.0,
+      "refund": 5164.0,
+      "orders": 316.0,
+      "uv": 2478.0,
+      "pv": 98770.0,
+      "newcust": 0.0,
+      "adcost": 8947.71
+    },
+    "douyin2": {
+      "gmv": 40734.0,
+      "refund": 4697.0,
+      "orders": 260.0,
+      "uv": 1805.0,
+      "pv": 51648.0,
+      "newcust": 0.0,
+      "adcost": 13282.38
+    },
+    "douyin3": {
+      "gmv": 3477.55,
+      "refund": 477.0,
+      "orders": 37.0,
+      "uv": 648.0,
+      "pv": 23061.0,
+      "newcust": 0.0,
+      "adcost": 2393.29
+    },
+    "tmall_super": {
+      "gmv": 151066.0,
+      "refund": 14450.0,
+      "orders": 3973.0,
+      "uv": 17314.0,
+      "pv": 43688.0,
+      "newcust": 0.0,
+      "adcost": 0.0
+    },
+    "jd": {
+      "gmv": 157518.0,
+      "refund": 0.0,
+      "orders": 2423.0,
+      "uv": 5978.0,
+      "pv": 20887.0,
+      "newcust": 0.0,
+      "adcost": 11046.57
+    },
+    "tmall": {
+      "gmv": 182201.0,
+      "refund": 62415.0,
+      "orders": 2347.0,
+      "uv": 32890.0,
+      "pv": 97795.0,
+      "newcust": 0.0,
+      "adcost": 17339.0
+    },
+    "jd_pop": {
+      "gmv": 19287.0,
+      "refund": 552.0,
+      "orders": 277.0,
+      "uv": 1787.0,
+      "pv": 5416.0,
+      "newcust": 0.0,
+      "adcost": 1993.0
+    }
+  },
+  "2025-09-10": {
+    "douyin1": {
+      "gmv": 37032.0,
+      "refund": 4652.0,
+      "orders": 384.0,
+      "uv": 3037.0,
+      "pv": 127727.0,
+      "newcust": 0.0,
+      "adcost": 7462.54
+    },
+    "douyin2": {
+      "gmv": 40791.0,
+      "refund": 5106.0,
+      "orders": 262.0,
+      "uv": 1775.0,
+      "pv": 60617.0,
+      "newcust": 0.0,
+      "adcost": 15119.71176
+    },
+    "douyin3": {
+      "gmv": 2138.8,
+      "refund": 449.01,
+      "orders": 20.0,
+      "uv": 520.0,
+      "pv": 22511.0,
+      "newcust": 0.0,
+      "adcost": 1618.78
+    },
+    "tmall_super": {
+      "gmv": 231929.0,
+      "refund": 20252.0,
+      "orders": 4562.0,
+      "uv": 31079.0,
+      "pv": 64067.0,
+      "newcust": 0.0,
+      "adcost": 0.0
+    },
+    "jd": {
+      "gmv": 126382.0,
+      "refund": 0.0,
+      "orders": 2147.0,
+      "uv": 5713.0,
+      "pv": 19469.0,
+      "newcust": 0.0,
+      "adcost": 11034.53
+    },
+    "tmall": {
+      "gmv": 158055.0,
+      "refund": 34202.0,
+      "orders": 2345.0,
+      "uv": 34073.0,
+      "pv": 98003.0,
+      "newcust": 0.0,
+      "adcost": 19438.0
+    },
+    "jd_pop": {
+      "gmv": 15999.0,
+      "refund": 490.0,
+      "orders": 253.0,
+      "uv": 1778.0,
+      "pv": 4639.0,
+      "newcust": 0.0,
+      "adcost": 1701.0
+    }
+  },
+  "2025-09-11": {
+    "douyin1": {
+      "gmv": 37111.0,
+      "refund": 3813.0,
+      "orders": 362.0,
+      "uv": 2989.0,
+      "pv": 129194.0,
+      "newcust": 0.0,
+      "adcost": 10007.61
+    },
+    "douyin2": {
+      "gmv": 24970.0,
+      "refund": 2291.0,
+      "orders": 156.0,
+      "uv": 1402.0,
+      "pv": 39742.0,
+      "newcust": 0.0,
+      "adcost": 8719.07
+    },
+    "douyin3": {
+      "gmv": 2921.7,
+      "refund": 297.0,
+      "orders": 31.0,
+      "uv": 459.0,
+      "pv": 20554.0,
+      "newcust": 0.0,
+      "adcost": 1669.56
+    },
+    "tmall_super": {
+      "gmv": 138213.0,
+      "refund": 11236.0,
+      "orders": 3257.0,
+      "uv": 19337.0,
+      "pv": 45884.0,
+      "newcust": 0.0,
+      "adcost": 0.0
+    },
+    "jd": {
+      "gmv": 128353.0,
+      "refund": 0.0,
+      "orders": 2018.0,
+      "uv": 5123.0,
+      "pv": 16609.0,
+      "newcust": 0.0,
+      "adcost": 10065.33
+    },
+    "tmall": {
+      "gmv": 157493.0,
+      "refund": 44213.0,
+      "orders": 2340.0,
+      "uv": 34054.0,
+      "pv": 97614.0,
+      "newcust": 0.0,
+      "adcost": 16633.0
+    },
+    "jd_pop": {
+      "gmv": 19924.0,
+      "refund": 406.0,
+      "orders": 299.0,
+      "uv": 2282.0,
+      "pv": 6226.0,
+      "newcust": 0.0,
+      "adcost": 1848.0
+    }
+  },
+  "2025-09-12": {
+    "douyin1": {
+      "gmv": 14042.0,
+      "refund": 1822.0,
+      "orders": 140.0,
+      "uv": 1937.0,
+      "pv": 82920.0,
+      "newcust": 0.0,
+      "adcost": 4620.84
+    },
+    "douyin2": {
+      "gmv": 33969.0,
+      "refund": 5394.0,
+      "orders": 217.0,
+      "uv": 1812.0,
+      "pv": 66357.0,
+      "newcust": 0.0,
+      "adcost": 11951.8
+    },
+    "douyin3": {
+      "gmv": 2224.5,
+      "refund": 366.0,
+      "orders": 26.0,
+      "uv": 1117.0,
+      "pv": 23958.0,
+      "newcust": 0.0,
+      "adcost": 1711.04
+    },
+    "tmall_super": {
+      "gmv": 105540.0,
+      "refund": 7907.0,
+      "orders": 2847.0,
+      "uv": 15404.0,
+      "pv": 36168.0,
+      "newcust": 0.0,
+      "adcost": 0.0
+    },
+    "jd": {
+      "gmv": 133846.0,
+      "refund": 0.0,
+      "orders": 2070.0,
+      "uv": 5147.0,
+      "pv": 17388.0,
+      "newcust": 0.0,
+      "adcost": 10460.58
+    },
+    "tmall": {
+      "gmv": 116361.0,
+      "refund": 31350.0,
+      "orders": 1816.0,
+      "uv": 28560.0,
+      "pv": 83726.0,
+      "newcust": 0.0,
+      "adcost": 14017.0
+    },
+    "jd_pop": {
+      "gmv": 17068.0,
+      "refund": 493.0,
+      "orders": 261.0,
+      "uv": 1660.0,
+      "pv": 4663.0,
+      "newcust": 0.0,
+      "adcost": 1726.0
+    }
+  },
+  "2025-09-13": {
+    "douyin1": {
+      "gmv": 21720.0,
+      "refund": 2794.0,
+      "orders": 223.0,
+      "uv": 2327.0,
+      "pv": 103578.0,
+      "newcust": 0.0,
+      "adcost": 3004.84
+    },
+    "douyin2": {
+      "gmv": 13616.0,
+      "refund": 1623.0,
+      "orders": 85.0,
+      "uv": 1208.0,
+      "pv": 39961.0,
+      "newcust": 0.0,
+      "adcost": 4087.34
+    },
+    "douyin3": {
+      "gmv": 3407.6,
+      "refund": 615.0,
+      "orders": 36.0,
+      "uv": 420.0,
+      "pv": 14912.0,
+      "newcust": 0.0,
+      "adcost": 1351.41
+    },
+    "tmall_super": {
+      "gmv": 158307.0,
+      "refund": 13819.0,
+      "orders": 4934.0,
+      "uv": 13707.0,
+      "pv": 33077.0,
+      "newcust": 0.0,
+      "adcost": 0.0
+    },
+    "jd": {
+      "gmv": 117204.0,
+      "refund": 0.0,
+      "orders": 2066.0,
+      "uv": 5695.0,
+      "pv": 17978.0,
+      "newcust": 0.0,
+      "adcost": 10226.02
+    },
+    "tmall": {
+      "gmv": 135996.0,
+      "refund": 29346.0,
+      "orders": 2149.0,
+      "uv": 27819.0,
+      "pv": 85991.0,
+      "newcust": 0.0,
+      "adcost": 15279.0
+    },
+    "jd_pop": {
+      "gmv": 14573.0,
+      "refund": 563.0,
+      "orders": 233.0,
+      "uv": 1643.0,
+      "pv": 4279.0,
+      "newcust": 0.0,
+      "adcost": 1685.0
+    }
+  },
+  "2025-09-14": {
+    "douyin1": {
+      "gmv": 28759.0,
+      "refund": 3235.0,
+      "orders": 268.0,
+      "uv": 2523.0,
+      "pv": 94021.0,
+      "newcust": 0.0,
+      "adcost": 7994.4
+    },
+    "douyin2": {
+      "gmv": 46069.0,
+      "refund": 4876.0,
+      "orders": 293.0,
+      "uv": 1947.0,
+      "pv": 62478.0,
+      "newcust": 0.0,
+      "adcost": 16294.53
+    },
+    "douyin3": {
+      "gmv": 2684.7,
+      "refund": 387.0,
+      "orders": 28.0,
+      "uv": 426.0,
+      "pv": 15553.0,
+      "newcust": 0.0,
+      "adcost": 1360.66
+    },
+    "tmall_super": {
+      "gmv": 182093.0,
+      "refund": 19669.0,
+      "orders": 4986.0,
+      "uv": 18812.0,
+      "pv": 42421.0,
+      "newcust": 0.0,
+      "adcost": 0.0
+    },
+    "jd": {
+      "gmv": 128123.0,
+      "refund": 0.0,
+      "orders": 2260.0,
+      "uv": 5672.0,
+      "pv": 18555.0,
+      "newcust": 0.0,
+      "adcost": 10603.14
+    },
+    "tmall": {
+      "gmv": 162940.0,
+      "refund": 32875.0,
+      "orders": 2522.0,
+      "uv": 37562.0,
+      "pv": 109072.0,
+      "newcust": 0.0,
+      "adcost": 16161.0
+    },
+    "jd_pop": {
+      "gmv": 17285.0,
+      "refund": 220.0,
+      "orders": 260.0,
+      "uv": 1710.0,
+      "pv": 4710.0,
+      "newcust": 0.0,
+      "adcost": 1716.0
+    }
+  },
+  "2025-09-15": {
+    "douyin1": {
+      "gmv": 31781.0,
+      "refund": 2691.0,
+      "orders": 319.0,
+      "uv": 2647.0,
+      "pv": 105791.0,
+      "newcust": 0.0,
+      "adcost": 9511.17
+    },
+    "douyin2": {
+      "gmv": 57978.0,
+      "refund": 7267.0,
+      "orders": 371.0,
+      "uv": 2356.0,
+      "pv": 72985.0,
+      "newcust": 0.0,
+      "adcost": 22361.89
+    },
+    "douyin3": {
+      "gmv": 1619.0,
+      "refund": 184.9,
+      "orders": 19.0,
+      "uv": 417.0,
+      "pv": 14882.0,
+      "newcust": 0.0,
+      "adcost": 1154.86
+    },
+    "tmall_super": {
+      "gmv": 134398.0,
+      "refund": 10048.0,
+      "orders": 3886.0,
+      "uv": 13598.0,
+      "pv": 33056.0,
+      "newcust": 0.0,
+      "adcost": 0.0
+    },
+    "jd": {
+      "gmv": 133183.0,
+      "refund": 0.0,
+      "orders": 2170.0,
+      "uv": 5849.0,
+      "pv": 19281.0,
+      "newcust": 0.0,
+      "adcost": 11326.94
+    },
+    "tmall": {
+      "gmv": 96049.0,
+      "refund": 11727.0,
+      "orders": 1727.0,
+      "uv": 25499.0,
+      "pv": 81661.0,
+      "newcust": 0.0,
+      "adcost": 13667.0
+    },
+    "jd_pop": {
+      "gmv": 22449.0,
+      "refund": 467.0,
+      "orders": 321.0,
+      "uv": 1765.0,
+      "pv": 5141.0,
+      "newcust": 0.0,
+      "adcost": 1902.0
+    }
+  },
+  "2025-09-16": {
+    "douyin1": {
+      "gmv": 44098.0,
+      "refund": 5802.0,
+      "orders": 424.0,
+      "uv": 3253.0,
+      "pv": 130013.0,
+      "newcust": 0.0,
+      "adcost": 12295.5
+    },
+    "douyin2": {
+      "gmv": 30755.0,
+      "refund": 3923.0,
+      "orders": 195.0,
+      "uv": 1416.0,
+      "pv": 52365.0,
+      "newcust": 0.0,
+      "adcost": 9934.16
+    },
+    "douyin3": {
+      "gmv": 2096.9,
+      "refund": 297.0,
+      "orders": 23.0,
+      "uv": 342.0,
+      "pv": 13284.0,
+      "newcust": 0.0,
+      "adcost": 1101.91
+    },
+    "tmall_super": {
+      "gmv": 131286.0,
+      "refund": 9702.0,
+      "orders": 4029.0,
+      "uv": 15762.0,
+      "pv": 35400.0,
+      "newcust": 0.0,
+      "adcost": 0.0
+    },
+    "jd": {
+      "gmv": 123779.0,
+      "refund": 0.0,
+      "orders": 1949.0,
+      "uv": 5274.0,
+      "pv": 18172.0,
+      "newcust": 0.0,
+      "adcost": 11577.03
+    },
+    "tmall": {
+      "gmv": 91050.0,
+      "refund": 10292.0,
+      "orders": 1721.0,
+      "uv": 24884.0,
+      "pv": 77176.0,
+      "newcust": 0.0,
+      "adcost": 13377.0
+    },
+    "jd_pop": {
+      "gmv": 13775.0,
+      "refund": 415.0,
+      "orders": 220.0,
+      "uv": 1750.0,
+      "pv": 4986.0,
+      "newcust": 0.0,
+      "adcost": 1641.0
+    }
+  },
+  "2025-09-17": {
+    "douyin1": {
+      "gmv": 19796.0,
+      "refund": 2875.0,
+      "orders": 200.0,
+      "uv": 2245.0,
+      "pv": 89165.0,
+      "newcust": 0.0,
+      "adcost": 4878.14
+    },
+    "douyin2": {
+      "gmv": 26767.0,
+      "refund": 4117.0,
+      "orders": 174.0,
+      "uv": 1377.0,
+      "pv": 47778.0,
+      "newcust": 0.0,
+      "adcost": 9537.36
+    },
+    "douyin3": {
+      "gmv": 1745.6,
+      "refund": 159.0,
+      "orders": 20.0,
+      "uv": 424.0,
+      "pv": 14686.0,
+      "newcust": 0.0,
+      "adcost": 1212.3
+    },
+    "tmall_super": {
+      "gmv": 126356.0,
+      "refund": 9067.0,
+      "orders": 3868.0,
+      "uv": 13578.0,
+      "pv": 33330.0,
+      "newcust": 0.0,
+      "adcost": 0.0
+    },
+    "jd": {
+      "gmv": 120373.0,
+      "refund": 0.0,
+      "orders": 1649.0,
+      "uv": 5216.0,
+      "pv": 17186.0,
+      "newcust": 0.0,
+      "adcost": 11132.24
+    },
+    "tmall": {
+      "gmv": 80282.0,
+      "refund": 7362.0,
+      "orders": 1684.0,
+      "uv": 30028.0,
+      "pv": 85744.0,
+      "newcust": 0.0,
+      "adcost": 11899.0
+    },
+    "jd_pop": {
+      "gmv": 13857.0,
+      "refund": 535.0,
+      "orders": 225.0,
+      "uv": 1586.0,
+      "pv": 4715.0,
+      "newcust": 0.0,
+      "adcost": 1676.0
+    }
+  },
+  "2025-09-18": {
+    "douyin1": {
+      "gmv": 49772.0,
+      "refund": 3664.0,
+      "orders": 493.0,
+      "uv": 3552.0,
+      "pv": 135415.0,
+      "newcust": 0.0,
+      "adcost": 14180.42
+    },
+    "douyin2": {
+      "gmv": 34372.0,
+      "refund": 4322.0,
+      "orders": 214.0,
+      "uv": 1781.0,
+      "pv": 68273.0,
+      "newcust": 0.0,
+      "adcost": 14109.54
+    },
+    "douyin3": {
+      "gmv": 1952.4,
+      "refund": 366.0,
+      "orders": 23.0,
+      "uv": 477.0,
+      "pv": 16515.0,
+      "newcust": 0.0,
+      "adcost": 1358.87
+    },
+    "tmall_super": {
+      "gmv": 166167.0,
+      "refund": 14236.0,
+      "orders": 6032.0,
+      "uv": 25797.0,
+      "pv": 83153.0,
+      "newcust": 0.0,
+      "adcost": 0.0
+    },
+    "jd": {
+      "gmv": 138732.0,
+      "refund": 0.0,
+      "orders": 1860.0,
+      "uv": 5528.0,
+      "pv": 18832.0,
+      "newcust": 0.0,
+      "adcost": 11351.74
+    },
+    "tmall": {
+      "gmv": 95776.0,
+      "refund": 13209.0,
+      "orders": 1738.0,
+      "uv": 25412.0,
+      "pv": 73459.0,
+      "newcust": 0.0,
+      "adcost": 13350.0
+    },
+    "jd_pop": {
+      "gmv": 15755.0,
+      "refund": 176.0,
+      "orders": 233.0,
+      "uv": 1479.0,
+      "pv": 4049.0,
+      "newcust": 0.0,
+      "adcost": 1613.0
+    }
+  },
+  "2025-09-19": {
+    "douyin1": {
+      "gmv": 25284.0,
+      "refund": 2460.0,
+      "orders": 253.0,
+      "uv": 2273.0,
+      "pv": 88548.0,
+      "newcust": 0.0,
+      "adcost": 7599.58
+    },
+    "douyin2": {
+      "gmv": 25523.0,
+      "refund": 2443.0,
+      "orders": 171.0,
+      "uv": 1302.0,
+      "pv": 53546.0,
+      "newcust": 0.0,
+      "adcost": 9767.62
+    },
+    "douyin3": {
+      "gmv": 2807.2,
+      "refund": 366.0,
+      "orders": 29.0,
+      "uv": 443.0,
+      "pv": 16428.0,
+      "newcust": 0.0,
+      "adcost": 1395.72
+    },
+    "tmall_super": {
+      "gmv": 135323.0,
+      "refund": 8933.0,
+      "orders": 3931.0,
+      "uv": 16224.0,
+      "pv": 39647.0,
+      "newcust": 0.0,
+      "adcost": 0.0
+    },
+    "jd": {
+      "gmv": 127964.0,
+      "refund": 0.0,
+      "orders": 1759.0,
+      "uv": 4503.0,
+      "pv": 15186.0,
+      "newcust": 0.0,
+      "adcost": 10501.28
+    },
+    "tmall": {
+      "gmv": 79815.0,
+      "refund": 14475.0,
+      "orders": 1519.0,
+      "uv": 28972.0,
+      "pv": 78820.0,
+      "newcust": 0.0,
+      "adcost": 12568.0
+    },
+    "jd_pop": {
+      "gmv": 16038.0,
+      "refund": 593.0,
+      "orders": 226.0,
+      "uv": 1364.0,
+      "pv": 3547.0,
+      "newcust": 0.0,
+      "adcost": 1710.0
+    }
+  },
+  "2025-09-20": {
+    "douyin1": {
+      "gmv": 14111.0,
+      "refund": 1234.0,
+      "orders": 152.0,
+      "uv": 1814.0,
+      "pv": 74462.0,
+      "newcust": 0.0,
+      "adcost": 1630.17
+    },
+    "douyin2": {
+      "gmv": 21517.0,
+      "refund": 2849.0,
+      "orders": 143.0,
+      "uv": 1359.0,
+      "pv": 54667.0,
+      "newcust": 0.0,
+      "adcost": 7986.69
+    },
+    "douyin3": {
+      "gmv": 2619.2,
+      "refund": 605.9,
+      "orders": 28.0,
+      "uv": 417.0,
+      "pv": 15228.0,
+      "newcust": 0.0,
+      "adcost": 1383.82
+    },
+    "tmall_super": {
+      "gmv": 140181.0,
+      "refund": 9983.0,
+      "orders": 4282.0,
+      "uv": 13538.0,
+      "pv": 32575.0,
+      "newcust": 0.0,
+      "adcost": 0.0
+    },
+    "jd": {
+      "gmv": 106859.0,
+      "refund": 0.0,
+      "orders": 1611.0,
+      "uv": 4451.0,
+      "pv": 14662.0,
+      "newcust": 0.0,
+      "adcost": 9573.73
+    },
+    "tmall": {
+      "gmv": 64128.0,
+      "refund": 10159.0,
+      "orders": 1403.0,
+      "uv": 22713.0,
+      "pv": 65731.0,
+      "newcust": 0.0,
+      "adcost": 11401.0
+    },
+    "jd_pop": {
+      "gmv": 16330.0,
+      "refund": 527.0,
+      "orders": 249.0,
+      "uv": 1336.0,
+      "pv": 3573.0,
+      "newcust": 0.0,
+      "adcost": 1711.0
+    }
+  },
+  "2025-09-21": {
+    "douyin1": {
+      "gmv": 35505.0,
+      "refund": 2685.0,
+      "orders": 348.0,
+      "uv": 2530.0,
+      "pv": 102717.0,
+      "newcust": 0.0,
+      "adcost": 10414.28
+    },
+    "douyin2": {
+      "gmv": 24220.0,
+      "refund": 3472.0,
+      "orders": 153.0,
+      "uv": 1151.0,
+      "pv": 40542.0,
+      "newcust": 0.0,
+      "adcost": 9363.74
+    },
+    "douyin3": {
+      "gmv": 2601.6,
+      "refund": 297.0,
+      "orders": 31.0,
+      "uv": 450.0,
+      "pv": 18178.0,
+      "newcust": 0.0,
+      "adcost": 1539.49
+    },
+    "tmall_super": {
+      "gmv": 113937.0,
+      "refund": 8595.0,
+      "orders": 3514.0,
+      "uv": 12452.0,
+      "pv": 31210.0,
+      "newcust": 0.0,
+      "adcost": 0.0
+    },
+    "jd": {
+      "gmv": 108398.0,
+      "refund": 0.0,
+      "orders": 1642.0,
+      "uv": 4453.0,
+      "pv": 14631.0,
+      "newcust": 0.0,
+      "adcost": 10035.49
+    },
+    "tmall": {
+      "gmv": 83804.0,
+      "refund": 6188.0,
+      "orders": 1620.0,
+      "uv": 19986.0,
+      "pv": 66659.0,
+      "newcust": 0.0,
+      "adcost": 12790.0
+    },
+    "jd_pop": {
+      "gmv": 14532.0,
+      "refund": 197.0,
+      "orders": 217.0,
+      "uv": 1282.0,
+      "pv": 3596.0,
+      "newcust": 0.0,
+      "adcost": 1819.0
+    }
+  },
+  "2025-09-22": {
+    "douyin1": {
+      "gmv": 29926.0,
+      "refund": 3049.0,
+      "orders": 297.0,
+      "uv": 2648.0,
+      "pv": 123951.0,
+      "newcust": 0.0,
+      "adcost": 7574.24
+    },
+    "douyin2": {
+      "gmv": 6887.0,
+      "refund": 1339.0,
+      "orders": 43.0,
+      "uv": 667.0,
+      "pv": 25713.0,
+      "newcust": 0.0,
+      "adcost": 1936.35
+    },
+    "douyin3": {
+      "gmv": 2198.6,
+      "refund": 380.15,
+      "orders": 25.0,
+      "uv": 423.0,
+      "pv": 18214.0,
+      "newcust": 0.0,
+      "adcost": 1496.03
+    },
+    "tmall_super": {
+      "gmv": 157989.0,
+      "refund": 17679.0,
+      "orders": 4059.0,
+      "uv": 13295.0,
+      "pv": 35895.0,
+      "newcust": 0.0,
+      "adcost": 0.0
+    },
+    "jd": {
+      "gmv": 129695.0,
+      "refund": 0.0,
+      "orders": 1860.0,
+      "uv": 4746.0,
+      "pv": 16264.0,
+      "newcust": 0.0,
+      "adcost": 10149.76
+    },
+    "tmall": {
+      "gmv": 173830.0,
+      "refund": 32815.0,
+      "orders": 2759.0,
+      "uv": 26934.0,
+      "pv": 86374.0,
+      "newcust": 0.0,
+      "adcost": 18920.0
+    },
+    "jd_pop": {
+      "gmv": 15424.0,
+      "refund": 311.0,
+      "orders": 223.0,
+      "uv": 1423.0,
+      "pv": 3986.0,
+      "newcust": 0.0,
+      "adcost": 1645.0
+    }
+  },
+  "2025-09-23": {
+    "douyin1": {
+      "gmv": 41382.0,
+      "refund": 5551.0,
+      "orders": 415.0,
+      "uv": 2932.0,
+      "pv": 125369.0,
+      "newcust": 0.0,
+      "adcost": 11910.51
+    },
+    "douyin2": {
+      "gmv": 23725.0,
+      "refund": 3664.0,
+      "orders": 152.0,
+      "uv": 1265.0,
+      "pv": 52199.0,
+      "newcust": 0.0,
+      "adcost": 9037.95
+    },
+    "douyin3": {
+      "gmv": 1760.5,
+      "refund": 104.9,
+      "orders": 20.0,
+      "uv": 406.0,
+      "pv": 15387.0,
+      "newcust": 0.0,
+      "adcost": 1361.43
+    },
+    "tmall_super": {
+      "gmv": 136350.0,
+      "refund": 18983.0,
+      "orders": 3552.0,
+      "uv": 14611.0,
+      "pv": 34151.0,
+      "newcust": 0.0,
+      "adcost": 0.0
+    },
+    "jd": {
+      "gmv": 111072.0,
+      "refund": 0.0,
+      "orders": 1659.0,
+      "uv": 4734.0,
+      "pv": 15525.0,
+      "newcust": 0.0,
+      "adcost": 10063.2
+    },
+    "tmall": {
+      "gmv": 160081.0,
+      "refund": 37837.0,
+      "orders": 2484.0,
+      "uv": 31508.0,
+      "pv": 92581.0,
+      "newcust": 0.0,
+      "adcost": 17457.0
+    },
+    "jd_pop": {
+      "gmv": 15062.0,
+      "refund": 607.0,
+      "orders": 215.0,
+      "uv": 1437.0,
+      "pv": 3908.0,
+      "newcust": 0.0,
+      "adcost": 1815.0
+    }
+  },
+  "2025-09-24": {
+    "douyin1": {
+      "gmv": 35086.0,
+      "refund": 3488.0,
+      "orders": 352.0,
+      "uv": 2672.0,
+      "pv": 116221.0,
+      "newcust": 0.0,
+      "adcost": 9893.24
+    },
+    "douyin2": {
+      "gmv": 43248.0,
+      "refund": 9383.0,
+      "orders": 276.0,
+      "uv": 1732.0,
+      "pv": 65805.0,
+      "newcust": 0.0,
+      "adcost": 16825.02
+    },
+    "douyin3": {
+      "gmv": 2102.3,
+      "refund": 228.0,
+      "orders": 24.0,
+      "uv": 424.0,
+      "pv": 14655.0,
+      "newcust": 0.0,
+      "adcost": 1419.33
+    },
+    "tmall_super": {
+      "gmv": 125796.0,
+      "refund": 12688.0,
+      "orders": 3485.0,
+      "uv": 12648.0,
+      "pv": 32308.0,
+      "newcust": 0.0,
+      "adcost": 0.0
+    },
+    "jd": {
+      "gmv": 119724.0,
+      "refund": 0.0,
+      "orders": 1756.0,
+      "uv": 5126.0,
+      "pv": 17299.0,
+      "newcust": 0.0,
+      "adcost": 9877.7
+    },
+    "tmall": {
+      "gmv": 141688.0,
+      "refund": 39173.0,
+      "orders": 2302.0,
+      "uv": 36195.0,
+      "pv": 101948.0,
+      "newcust": 0.0,
+      "adcost": 16887.0
+    },
+    "jd_pop": {
+      "gmv": 14181.0,
+      "refund": 161.0,
+      "orders": 202.0,
+      "uv": 1450.0,
+      "pv": 3919.0,
+      "newcust": 0.0,
+      "adcost": 1914.0
+    }
+  },
+  "2025-09-25": {
+    "douyin1": {
+      "gmv": 40298.0,
+      "refund": 6211.0,
+      "orders": 404.0,
+      "uv": 3509.0,
+      "pv": 169615.0,
+      "newcust": 0.0,
+      "adcost": 11675.8
+    },
+    "douyin2": {
+      "gmv": 35339.0,
+      "refund": 6359.0,
+      "orders": 231.0,
+      "uv": 1778.0,
+      "pv": 67514.0,
+      "newcust": 0.0,
+      "adcost": 14234.1
+    },
+    "douyin3": {
+      "gmv": 1835.3,
+      "refund": 228.0,
+      "orders": 21.0,
+      "uv": 340.0,
+      "pv": 13371.0,
+      "newcust": 0.0,
+      "adcost": 1208.11
+    },
+    "tmall_super": {
+      "gmv": 123630.0,
+      "refund": 12666.0,
+      "orders": 3615.0,
+      "uv": 13792.0,
+      "pv": 31525.0,
+      "newcust": 0.0,
+      "adcost": 0.0
+    },
+    "jd": {
+      "gmv": 130215.0,
+      "refund": 0.0,
+      "orders": 1855.0,
+      "uv": 5319.0,
+      "pv": 17908.0,
+      "newcust": 0.0,
+      "adcost": 10094.73
+    },
+    "tmall": {
+      "gmv": 121575.0,
+      "refund": 28580.0,
+      "orders": 1966.0,
+      "uv": 28505.0,
+      "pv": 87944.0,
+      "newcust": 0.0,
+      "adcost": 15985.0
+    },
+    "jd_pop": {
+      "gmv": 14435.0,
+      "refund": 197.0,
+      "orders": 201.0,
+      "uv": 1395.0,
+      "pv": 3910.0,
+      "newcust": 0.0,
+      "adcost": 1925.0
+    }
+  },
+  "2025-09-26": {
+    "douyin1": {
+      "gmv": 30278.0,
+      "refund": 2531.0,
+      "orders": 318.0,
+      "uv": 1740.0,
+      "pv": 87313.0,
+      "newcust": 0.0,
+      "adcost": 8403.76
+    },
+    "douyin2": {
+      "gmv": 27786.0,
+      "refund": 5233.0,
+      "orders": 184.0,
+      "uv": 1547.0,
+      "pv": 65610.0,
+      "newcust": 0.0,
+      "adcost": 11885.04
+    },
+    "douyin3": {
+      "gmv": 3527.7,
+      "refund": 447.2,
+      "orders": 42.0,
+      "uv": 581.0,
+      "pv": 17578.0,
+      "newcust": 0.0,
+      "adcost": 2035.71
+    },
+    "tmall_super": {
+      "gmv": 109718.0,
+      "refund": 7090.0,
+      "orders": 3117.0,
+      "uv": 11772.0,
+      "pv": 27854.0,
+      "newcust": 0.0,
+      "adcost": 0.0
+    },
+    "jd": {
+      "gmv": 117867.0,
+      "refund": 0.0,
+      "orders": 1707.0,
+      "uv": 4701.0,
+      "pv": 14941.0,
+      "newcust": 0.0,
+      "adcost": 10207.1
+    },
+    "tmall": {
+      "gmv": 115575.0,
+      "refund": 27871.0,
+      "orders": 1892.0,
+      "uv": 25167.0,
+      "pv": 77481.0,
+      "newcust": 0.0,
+      "adcost": 13948.0
+    },
+    "jd_pop": {
+      "gmv": 16196.0,
+      "refund": 361.0,
+      "orders": 240.0,
+      "uv": 1405.0,
+      "pv": 3826.0,
+      "newcust": 0.0,
+      "adcost": 1987.0
+    }
+  },
+  "2025-09-27": {
+    "douyin1": {
+      "gmv": 28445.0,
+      "refund": 3192.0,
+      "orders": 286.0,
+      "uv": 1581.0,
+      "pv": 59155.0,
+      "newcust": 0.0,
+      "adcost": 7397.53
+    },
+    "douyin2": {
+      "gmv": 20246.0,
+      "refund": 4458.0,
+      "orders": 118.0,
+      "uv": 1339.0,
+      "pv": 47614.0,
+      "newcust": 0.0,
+      "adcost": 7627.74041
+    },
+    "douyin3": {
+      "gmv": 3716.54,
+      "refund": 297.0,
+      "orders": 47.0,
+      "uv": 645.0,
+      "pv": 19091.0,
+      "newcust": 0.0,
+      "adcost": 2510.25
+    },
+    "tmall_super": {
+      "gmv": 108532.0,
+      "refund": 7139.0,
+      "orders": 2939.0,
+      "uv": 13306.0,
+      "pv": 30499.0,
+      "newcust": 0.0,
+      "adcost": 0.0
+    },
+    "jd": {
+      "gmv": 132988.0,
+      "refund": 0.0,
+      "orders": 2336.0,
+      "uv": 7052.0,
+      "pv": 18514.0,
+      "newcust": 0.0,
+      "adcost": 9635.73
+    },
+    "tmall": {
+      "gmv": 91418.0,
+      "refund": 24190.0,
+      "orders": 1606.0,
+      "uv": 21951.0,
+      "pv": 71898.0,
+      "newcust": 0.0,
+      "adcost": 12722.0
+    },
+    "jd_pop": {
+      "gmv": 13039.0,
+      "refund": 247.0,
+      "orders": 193.0,
+      "uv": 1506.0,
+      "pv": 3894.0,
+      "newcust": 0.0,
+      "adcost": 1871.0
+    }
+  },
+  "2025-09-28": {
+    "douyin1": {
+      "gmv": 26658.0,
+      "refund": 3478.0,
+      "orders": 277.0,
+      "uv": 2624.0,
+      "pv": 121521.0,
+      "newcust": 0.0,
+      "adcost": 7966.43
+    },
+    "douyin2": {
+      "gmv": 196403.0,
+      "refund": 40467.0,
+      "orders": 1514.0,
+      "uv": 11363.0,
+      "pv": 353399.0,
+      "newcust": 0.0,
+      "adcost": 72089.09539
+    },
+    "douyin3": {
+      "gmv": 3845.6,
+      "refund": 971.9,
+      "orders": 44.0,
+      "uv": 487.0,
+      "pv": 16158.0,
+      "newcust": 0.0,
+      "adcost": 1795.61
+    },
+    "tmall_super": {
+      "gmv": 100965.0,
+      "refund": 6343.0,
+      "orders": 2722.0,
+      "uv": 12937.0,
+      "pv": 28163.0,
+      "newcust": 0.0,
+      "adcost": 0.0
+    },
+    "jd": {
+      "gmv": 116371.0,
+      "refund": 0.0,
+      "orders": 1637.0,
+      "uv": 4882.0,
+      "pv": 14882.0,
+      "newcust": 0.0,
+      "adcost": 8744.67
+    },
+    "tmall": {
+      "gmv": 85712.0,
+      "refund": 21007.0,
+      "orders": 1423.0,
+      "uv": 18765.0,
+      "pv": 63593.0,
+      "newcust": 0.0,
+      "adcost": 12174.0
+    },
+    "jd_pop": {
+      "gmv": 12319.0,
+      "refund": 322.0,
+      "orders": 177.0,
+      "uv": 1363.0,
+      "pv": 3449.0,
+      "newcust": 0.0,
+      "adcost": 2025.0
+    }
+  },
+  "2025-09-29": {
+    "douyin1": {
+      "gmv": 28767.0,
+      "refund": 6025.0,
+      "orders": 288.0,
+      "uv": 2197.0,
+      "pv": 105650.0,
+      "newcust": 0.0,
+      "adcost": 8050.57
+    },
+    "douyin2": {
+      "gmv": 72926.0,
+      "refund": 17397.0,
+      "orders": 569.0,
+      "uv": 4162.0,
+      "pv": 168776.0,
+      "newcust": 0.0,
+      "adcost": 24777.0637
+    },
+    "douyin3": {
+      "gmv": 1178.3,
+      "refund": 0.0,
+      "orders": 18.0,
+      "uv": 285.0,
+      "pv": 8360.0,
+      "newcust": 0.0,
+      "adcost": 979.89
+    },
+    "tmall_super": {
+      "gmv": 80651.0,
+      "refund": 6014.0,
+      "orders": 2227.0,
+      "uv": 10047.0,
+      "pv": 22340.0,
+      "newcust": 0.0,
+      "adcost": 0.0
+    },
+    "jd": {
+      "gmv": 99372.0,
+      "refund": 0.0,
+      "orders": 1480.0,
+      "uv": 4114.0,
+      "pv": 14316.0,
+      "newcust": 0.0,
+      "adcost": 9243.0
+    },
+    "tmall": {
+      "gmv": 74387.0,
+      "refund": 18281.0,
+      "orders": 1259.0,
+      "uv": 19010.0,
+      "pv": 59197.0,
+      "newcust": 0.0,
+      "adcost": 10583.0
+    },
+    "jd_pop": {
+      "gmv": 10047.0,
+      "refund": 365.0,
+      "orders": 142.0,
+      "uv": 1203.0,
+      "pv": 3215.0,
+      "newcust": 0.0,
+      "adcost": 1458.0
+    }
+  },
+  "2025-09-30": {
+    "douyin1": {
+      "gmv": 27778.0,
+      "refund": 2736.0,
+      "orders": 284.0,
+      "uv": 1781.0,
+      "pv": 81921.0,
+      "newcust": 0.0,
+      "adcost": 7239.76
+    },
+    "douyin2": {
+      "gmv": 93256.0,
+      "refund": 20617.0,
+      "orders": 731.0,
+      "uv": 4690.0,
+      "pv": 158735.0,
+      "newcust": 0.0,
+      "adcost": 32296.52
+    },
+    "douyin3": {
+      "gmv": 1010.6,
+      "refund": 129.0,
+      "orders": 13.0,
+      "uv": 209.0,
+      "pv": 6701.0,
+      "newcust": 0.0,
+      "adcost": 802.44
+    },
+    "tmall_super": {
+      "gmv": 71260.0,
+      "refund": 5164.0,
+      "orders": 2001.0,
+      "uv": 7914.0,
+      "pv": 19078.0,
+      "newcust": 0.0,
+      "adcost": 0.0
+    },
+    "jd": {
+      "gmv": 86921.0,
+      "refund": 0.0,
+      "orders": 1386.0,
+      "uv": 3649.0,
+      "pv": 11248.0,
+      "newcust": 0.0,
+      "adcost": 8645.84
+    },
+    "tmall": {
+      "gmv": 67503.0,
+      "refund": 14866.0,
+      "orders": 1168.0,
+      "uv": 19149.0,
+      "pv": 56381.0,
+      "newcust": 0.0,
+      "adcost": 9863.0
+    },
+    "jd_pop": {
+      "gmv": 9669.0,
+      "refund": 455.0,
+      "orders": 143.0,
+      "uv": 1171.0,
+      "pv": 2998.0,
+      "newcust": 0.0,
+      "adcost": 1575.0
+    }
+  }
+}
