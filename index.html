@@ -442,42 +442,64 @@ function fmtPct(v){if(isNaN(v)||v===null)return'--';return v.toFixed(1)+'%';}
 function shortDate(dtStr){if(!dtStr)return'';var p=dtStr.split('-');return(p[1]||'')+'-'+(p[2]||'');}
 
 /* Fetch shared data from data.json (cloud mode) */
+/* 2026-12-02 改造: 优先按月分片(chunks/YYYY-MM.json)加载, 规避大 data.json 跨境传输截断;
+   失败自动回退读 data.json(旧路径), 再失败用 localStorage。 */
+function applyCloudData(entries, targets){
+  var hasData=false;
+  for(var k in entries){hasData=true;break;}
+  if(!hasData)return false;
+  cloudData=entries;
+  if(targets){
+    cloudTargets=targets;
+    try{localStorage.setItem(TARGETS_KEY,JSON.stringify(targets));}catch(e){}
+  }
+  isCloudMode=true;
+  var badge=document.getElementById('dataModeBadge');
+  if(badge){
+    badge.textContent='腾讯文档工作日11点自动同步';
+    badge.style.background='#d1fae5';
+    badge.style.color='#059669';
+  }
+  var entryTab=document.querySelector('.tab[data-tab="entry"]');
+  if(entryTab)entryTab.style.display='none';
+  return true;
+}
 function fetchCloudData(callback){
-  fetch('data.json?_t='+Date.now())
-    .then(function(r){
-      if(!r.ok)throw new Error('not found');
-      return r.json();
+  /* 主路径: 读 chunks/index.json -> 并发拉各月分片 -> 合并 */
+  fetch('chunks/index.json?_t='+Date.now())
+    .then(function(r){ if(!r.ok)throw new Error('no index'); return r.json(); })
+    .then(function(idx){
+      var months=idx.months||[];
+      if(!months.length)throw new Error('empty months');
+      return Promise.all(months.map(function(m){
+        return fetch('chunks/'+m+'.json?_t='+Date.now())
+          .then(function(r){ if(!r.ok)throw new Error('chunk fail'); return r.json(); });
+      })).then(function(chunks){
+        var entries={};
+        chunks.forEach(function(c){ for(var k in c){entries[k]=c[k];} });
+        return {entries:entries, targets:idx.targets||null};
+      });
     })
-    .then(function(d){
-      /* Support nested format {_meta, entries} or flat format */
-      var entries = d.entries || d;
-      var hasData=false;
-      for(var k in entries){hasData=true;break;}
-      if(hasData){
-        cloudData=entries;
-        /* Also load targets from cloud data */
-        if(d.targets){
-          cloudTargets=d.targets;
-          /* Save to localStorage as fallback cache */
-          try{localStorage.setItem(TARGETS_KEY,JSON.stringify(d.targets));}catch(e){}
-        }
-        isCloudMode=true;
-        /* Update UI for cloud mode */
-        var badge=document.getElementById('dataModeBadge');
-        if(badge){
-          badge.textContent='腾讯文档工作日11点自动同步';
-          badge.style.background='#d1fae5';
-          badge.style.color='#059669';
-        }
-        /* Hide data entry tab in cloud mode */
-        var entryTab=document.querySelector('.tab[data-tab="entry"]');
-        if(entryTab)entryTab.style.display='none';
+    .then(function(res){
+      if(applyCloudData(res.entries, res.targets)){
+        if(callback)callback();
+      }else{
+        throw new Error('no data');
       }
-      if(callback)callback();
     })
     .catch(function(e){
-      /* No data.json found, use localStorage */
-      if(callback)callback();
+      /* 回退: 读单文件 data.json (旧路径) */
+      fetch('data.json?_t='+Date.now())
+        .then(function(r){ if(!r.ok)throw new Error('not found'); return r.json(); })
+        .then(function(d){
+          var entries=d.entries||d;
+          if(applyCloudData(entries, d.targets||null)){ if(callback)callback(); }
+          else { if(callback)callback(); }
+        })
+        .catch(function(e2){
+          /* 彻底失败, 用 localStorage */
+          if(callback)callback();
+        });
     });
 }
 
