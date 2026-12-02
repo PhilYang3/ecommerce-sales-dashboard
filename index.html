@@ -1375,6 +1375,8 @@ function renderSummaryTable(plats,byPlatform,totals){
 function loadSampleData(){
   var data=getData();
   if(Object.keys(data).length>0)return;
+  /* http/https 服务(线上或本地服务)由 fetchCloudData 加载真实数据, 此处仅 file:// 双击本地文件时兜底 */
+  if(location.protocol==='https:'||location.protocol==='http:'){ return; }
   var today=new Date();
   var samples=[];
   /* Generate 14 days: previous period (today-13 to today-7) + current period (today-6 to today) */
@@ -1387,6 +1389,9 @@ function loadSampleData(){
     tmall_super:{gmv:180000,refund:8000,orders:2000,uv:25000,pv:90000,newcust:400,adcost:25000},
     douyin1:{gmv:280000,refund:20000,orders:3800,uv:85000,pv:320000,newcust:1500,adcost:80000},
     douyin2:{gmv:160000,refund:12000,orders:2400,uv:55000,pv:210000,newcust:900,adcost:50000},
+    jd_pop:{gmv:90000,refund:5000,orders:1200,uv:18000,pv:60000,newcust:300,adcost:15000},
+    douyin3:{gmv:120000,refund:8000,orders:1800,uv:32000,pv:110000,newcust:500,adcost:30000},
+    douyin4:{gmv:80000,refund:5000,orders:1000,uv:15000,pv:52000,newcust:250,adcost:12000},
     pdd:{gmv:220000,refund:18000,orders:4200,uv:92000,pv:280000,newcust:1800,adcost:55000}
   };
   samples.forEach(function(dt,idx){
